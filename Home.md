@@ -1,7 +1,7 @@
 # My WebPageDesign Note
 
 * [1st week](week1.md)
-* [2ed week](week2.md)
+* [2nd week](week2.md)
 * [3rd week](week3.md)
 * [4th week](week4.md)
 * [5th week](week5.md)
@@ -11,7 +11,7 @@
 * [9th week](week9.md)
 * [10th week](week10.md)
 * [11st week](week11.md)
-* [12ed week](week12.md)
+* [12nd week](week12.md)
 * [13rd week](week13.md)
 * [14th week](week14.md)
 * [15th week](week15.md)

@@ -2,12 +2,13 @@
 
 ## HTML
 
-###
-Start tag | Element content     | End tag
-----------|---------------------|---------
-<h1>      | My First Heading    | </h1>
-<p>       | My first paragraph. | </p>
-<br>      | none                | none
+### Table
+
+|Start tag | Element content     | End tag
+|----------|---------------------|---------
+|h1        | My First Heading    | /h1
+|p         | My first paragraph. | /p
+|br        | none                | none
 
 
 ## pratice 

@@ -2,7 +2,7 @@
 
 ## HTML
 
-### Table
+### Element
 
 |Start tag | Element content     | End tag
 |----------|---------------------|---------
@@ -10,6 +10,18 @@
 |p         | My first paragraph. | /p
 |br        | none                | none
 
+### Formatting
+
+* < b > - Bold text
+* < strong > - Important text
+* < i > - Italic text
+* < em > - Emphasized text
+* < mark > - Marked text
+* < small > - Smaller text
+* < del > - Deleted text
+* < ins > - Intserted text
+* < sub > - Subscript text
+* < sup > - Superscript text
 
 ## pratice 
 ```html

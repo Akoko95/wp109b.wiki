@@ -1,6 +1,16 @@
 # Week2
 
-## HTML 
+## HTML
+
+###
+Start tag | Element content     | End tag
+----------|---------------------|---------
+<h1>      | My First Heading    | </h1>
+<p>       | My first paragraph. | </p>
+<br>      | none                | none
+
+
+## pratice 
 ```html
 <!DOCTYPE html>
 <html>

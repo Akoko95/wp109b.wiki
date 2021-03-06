@@ -1,6 +1,7 @@
 # Week2
 
 ## HTML 
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -16,3 +17,4 @@
 </body>
 
 </html>
+```

@@ -1,4 +1,4 @@
-# My WebPageDesign Note
+[My WebPageDesign Note](Note)
 
 * [1st week](week1.md)
 * [2nd week](week2.md)

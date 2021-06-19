@@ -142,15 +142,14 @@ width: 100px;
 
 #### Border Style
 ```md
-.  dotted (...)
-* dashed (---)
-* solid 
-* double (===)
-* groove (3D)
-* ridge (3D)
-* inset (3D)
-* outset (3D)
-* none (X)
-* hidden (X)
-* mix 
+1. dotted (...)
+2. dashed (---)
+3. solid 
+4. double (===)
+5. groove (3D)
+6. ridge (3D)
+7. inset (3D) outset (3D)
+8. none (X)
+9. hidden (X)
+10. mix 
 ```

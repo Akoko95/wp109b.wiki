@@ -3,7 +3,6 @@
 #### Selector
 
 ```
-selector {property:value; property:value};
 1. 
 #名稱{};
 <p id="名稱">段落</p>

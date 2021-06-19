@@ -36,7 +36,7 @@ p.名稱{};
 
 
 #### Background
-```md
+```html
 <style>
 #example1 {
   background-image: url(img_flwr.gif), url(paper.gif);
@@ -110,7 +110,7 @@ name {
 8. name :nth-child(even/odd) {background-color: color/#RGB;}  (even/odd change color)
 
 9. 
-n {
+name {
  margin-top: 10px;
  margin-bottom: 10px;
  margin-right: 10px;

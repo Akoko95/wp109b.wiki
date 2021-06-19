@@ -15,7 +15,7 @@
 
 3.
 *{};
-(所有版面套用)
+(Apply to all layouts)
 
 4.
 p#名稱{};

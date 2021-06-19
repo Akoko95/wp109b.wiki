@@ -37,7 +37,7 @@
 行間<abbr title="Hypertext Markup Language">HTML</abbr>亦受支援。
 ```
 ## Git
-*[tr_git](http://programmermedia.org/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/%E6%8A%80%E8%83%BD/git.md)
+* [Tr's Git](http://programmermedia.org/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/%E6%8A%80%E8%83%BD/git.md)
 ### DownLoad
 ```
 1. pwd  ==>查看所在資料夾

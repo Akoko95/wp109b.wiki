@@ -34,6 +34,7 @@ p.名稱{};
 7. /*註解*/ 
 ```
 
+
 #### Background
 ```html
 <style>
@@ -70,15 +71,86 @@ p.名稱{};
 ```
 
 ```html
-1. n {opacity:n; (0<=n<=1)} 
+1. name {opacity:n; (0<=n<=1)} 
    (透明度)
 
-2. n {background-image:url(" ")}
+2. name {background-image:url(" ")}
 
-3. n {background-repeat:repeat-x;}
+3. name {background-repeat:repeat-x;}
 
-4. n {background-repeat:no-repeat;}
+4. name {background-repeat:no-repeat;}
 
-5. n {background-position:  } (center/right/left)
+5. name {background-position:  } (center/right/left)
 
+```
+
+
+#### Border
+```html
+1. name {border-style: solid;}
+
+2. name {border-width:10xp;}
+
+3. name {border-width:10xp 10xp;} (:上下 前後;)
+
+4.
+name {
+  border-top-style: ;
+  border-right-style: ;
+  border-bottom-style: ;
+  border-left-style: ;
+}
+
+5. name {border: 10px style color;} (Apply to all)
+
+6. name {border: 10px style color/#RGB;}  (Add border for name-object)
+
+7. table {border-collapse: collapse;}  (框線合併)
+
+8. name :nth-child(even/odd) {background-color: color/#RGB;}  (even/odd change color)
+
+9.
+n {
+ margin-top: 10px;
+ margin-bottom: 10px;
+ margin-right: 10px;
+ margin-left: 10px;
+}
+(blank-outside)
+
+10.
+name {
+padding-top: 10px;
+padding-right: 10px;
+padding-bottom: 10px;
+padding-left: 10px;
+}
+(blank-inside)
+
+11. name {padding/margin: 10px;} 
+
+12.
+name {
+height: 100px;
+width: 100px;
+}
+(Fixed height and width)
+
+13. name {outline-style:solid;} 
+
+```
+
+#### Border Style
+```
+* dotted (...)
+* dashed (---)
+* solid 
+* double (===)
+* groove (3D)
+* ridge (3D)
+* inset (3D)
+* outset (3D)
+* none (X)
+* hidden (X)
+* mix 
 ```

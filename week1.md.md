@@ -38,5 +38,23 @@
 ```
 ## Git
 *[tr_git](http://programmermedia.org/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/%E6%8A%80%E8%83%BD/git.md)
+### DownLoad
+```
+1. pwd  ==>查看所在資料夾
 
-$pwd 查看路徑
+2. git clone 網址  ==>將檔案抓下
+```
+### UpLoad
+```
+1. pwd  ==>查看所在資料夾
+
+2. cd 回推資料夾名稱/  ==>切換資料夾
+
+3. git add -A  ==>將所有檔案加入儲存庫
+
+4. git commit -m "內容"
+
+5. git push origin main
+
+
+```

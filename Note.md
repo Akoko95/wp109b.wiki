@@ -1,3 +1,5 @@
+NOTE | CONTENT
+-----|--------
 NOTE I | [1st week](week1.md)
 NOTE II | [2nd week](week2.md)
 NOTE III | [3rd week](week3.md)

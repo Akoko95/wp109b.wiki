@@ -36,7 +36,7 @@ p.名稱{};
 
 #### Background
 ```html
-<html>
+<style>
 #example1 {
   background-image: url(img_flwr.gif), url(paper.gif);
   background-position: right bottom, left top;
@@ -66,7 +66,7 @@ p.名稱{};
   height: 500px;
   position: relative;
 }
-</html>
+</style>
 ```
 
 ```html

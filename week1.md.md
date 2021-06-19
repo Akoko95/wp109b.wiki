@@ -1,5 +1,5 @@
 ## Markdown
-* [example](markdown.md)
+* [Example](markdown.md)
 ```md
 # 一级標題
 

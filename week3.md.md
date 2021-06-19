@@ -36,7 +36,7 @@ p.名稱{};
 
 
 #### Background
-```html
+```md
 <style>
 #example1 {
   background-image: url(img_flwr.gif), url(paper.gif);
@@ -70,7 +70,7 @@ p.名稱{};
 </style>
 ```
 
-```html
+```md
 1. name {opacity:n; (0<=n<=1)} 
    (透明度)
 
@@ -86,14 +86,14 @@ p.名稱{};
 
 
 #### Border
-```html
+```md
 1. name {border-style: solid;}
 
 2. name {border-width:10xp;}
 
 3. name {border-width:10xp 10xp;} (:上下 前後;)
 
-4.
+4. 
 name {
   border-top-style: ;
   border-right-style: ;
@@ -109,7 +109,7 @@ name {
 
 8. name :nth-child(even/odd) {background-color: color/#RGB;}  (even/odd change color)
 
-9.
+9. 
 n {
  margin-top: 10px;
  margin-bottom: 10px;
@@ -118,7 +118,7 @@ n {
 }
 (blank-outside)
 
-10.
+10. 
 name {
 padding-top: 10px;
 padding-right: 10px;

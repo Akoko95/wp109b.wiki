@@ -142,7 +142,7 @@ width: 100px;
 
 #### Border Style
 ```md
-* dotted (...)
+.  dotted (...)
 * dashed (---)
 * solid 
 * double (===)

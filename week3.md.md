@@ -2,7 +2,7 @@
 
 #### Selector
 
-```
+```html
 1. 
 #名稱{};
 <p id="名稱">段落</p>
@@ -32,4 +32,19 @@ p.名稱{};
 (Apply 2 class)
 
 7. /*註解*/ 
+```
+
+#### Background
+```html
+1. n {opacity:n; (0<=n<=1)} 
+   (透明度)
+
+2. n {background-image:url(" ")}
+
+3. n {background-repeat:repeat-x;}
+
+4. n {background-repeat:no-repeat;}
+
+5. n {background-position:  } (center/right/left)
+
 ```

@@ -1,11 +1,11 @@
 NOTE | CONTENT
 -----|--------
- I | [Markdown & Git](week1.md)
- II | [HTML & CSS](week2.md)
- III | [CSS](week3.md)
- IV | [4th week](week4.md)
- V | [5th week](week5.md)
- VI | [6th week](week6.md)
+ I | [Markdown & Git](1st.md)
+ II | [HTML & CSS](2nd.md)
+ III | [CSS](3rd.md)
+ IV | [Java Script](4th.md)
+ V | [5th week](5th.md)
+ VI | [6th week](6th.md)
  VII | []()
  VIII | []()
  IX | []()

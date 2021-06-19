@@ -1,4 +1,3 @@
-# Week1
 ## Markdown
 * [wiki_example](markdown1.md)
 ```md

@@ -1,8 +1,8 @@
 NOTE | CONTENT
 -----|--------
- I | [1st week](week1.md)
- II | [2nd week](week2.md)
- III | [3rd week](week3.md)
+ I | [Markdown & Git](week1.md)
+ II | [HTML & CSS](week2.md)
+ III | [CSS](week3.md)
  IV | [4th week](week4.md)
  V | [5th week](week5.md)
  VI | [6th week](week6.md)

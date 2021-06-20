@@ -74,6 +74,7 @@ for (var i in a) {console.log("a[%s]=%d", i, a[i]);}
 10. array. sort()
    // Sort the array (Default: from small to large)
 ```
+#### *
 ```js
 > b=[ 1, 2, 3, 4, 5, 6, 7, 8 ]
 > r=b.splice(1,3, "a", "b", "c", "d")  // After removing (1,3) interval, insert the following elements

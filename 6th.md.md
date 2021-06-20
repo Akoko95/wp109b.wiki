@@ -1,3 +1,3 @@
-## JS
-### Function
-#### Anonymous function
+# JS
+## Function
+### Anonymous function

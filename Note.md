@@ -6,7 +6,7 @@ NOTE | CONTENT
  IV | [Java Script](4th.md)
  V | [JS](5th.md)
  VI | [JS](6th.md)
- VII | []()
+ VII | [JS](7th.md)
  VIII | []()
  IX | []()
  X | []()

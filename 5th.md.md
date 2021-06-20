@@ -76,7 +76,7 @@ for (var i in a) {console.log("a[%s]=%d", i, a[i]);}
 ```
 ```js
 > b=[ 1, 2, 3, 4, 5, 6, 7, 8 ]
-> r=b.splice(1,3, "a", "b", "c", "d")  // After removing the specified (1,3) interval, insert the following elements.
+> r=b.splice(1,3, "a", "b", "c", "d")  // After removing (1,3) interval, insert the following elements
 [ 2, 3, 4 ]
 > r                                    // (1,3) in the interval (2,3,4) is removed
 [ 2, 3, 4 ]

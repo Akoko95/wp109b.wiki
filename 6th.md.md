@@ -30,5 +30,6 @@ function f5(f, a) {
 console.log("sub(8,5)="+sub(3, 5));
 console.log("f5(sub,8)="+f5(sub,8));
 ```
-[Teacher's Gitlab](https://gitlab.com/ccc109/wp/-/tree/master/03-js/05-fptr)
+From: [Teacher's Gitlab](https://gitlab.com/ccc109/wp/-/tree/master/03-js/05-fptr)
+
 因為f被指派為sub，a被指派為8，因此f5(sub,8)=3>>sub(8,5)

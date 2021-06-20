@@ -1,4 +1,4 @@
-##JS
+## JS
 ### Declare variables
 ```js
 var a;
@@ -28,7 +28,7 @@ for (var i in a) {console.log("a[%s]=%d", i, a[i]);}
 ```
 * %s=index
 ### String
-```md
+```js
 1. str. substr(a,b)
    //從b個開始取出長度為a的子字串(Start from 0)
 2. str. substring(a,b) 

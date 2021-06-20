@@ -23,7 +23,7 @@ n= 7
 ```
 ### for-in
 ```js
-var a=[1,2,3,4,5,6,7];
+var a=[ 1, 2, 3, 4, 5, 6, 7 ];
 for (var i in a) {console.log("a[%s]=%d", i, a[i]);}
 ```
 * %s=index
@@ -70,7 +70,16 @@ for (var i in a) {console.log("a[%s]=%d", i, a[i]);}
 8. array. shift()
    // Take an element from the front of the array (The first element will be deleted)
 9. array. slice(a,b)
-   // Call the sub-array between the a-th and the b-th. (Not including a )
+   // Call the sub-array between the a-th and the b-th (Not including a )
 10. array. sort()
    // Sort the array (Default: from small to large)
+```
+```js
+> b=[ 1, 2, 3, 4, 5, 6, 7, 8 ]
+> r=b.splice(1,3, "a", "b", "c", "d")  // After removing the specified (1,3) interval, insert the following elements.
+[ 2, 3, 4 ]
+> r                                    // (1,3) in the interval (2,3,4) is removed
+[ 2, 3, 4 ]
+> b                                    // Insert "a", "b", "c", and "d"
+[ 1, 'a', 'b', 'c', 'd', 5, 6, 7, 8 ]
 ```

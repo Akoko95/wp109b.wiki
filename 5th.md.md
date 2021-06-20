@@ -1,3 +1,4 @@
+##JS
 ### Declare variables
 ```js
 var a;

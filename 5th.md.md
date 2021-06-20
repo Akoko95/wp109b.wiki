@@ -1,5 +1,8 @@
-### Declare variables & Output
+### Declare variables
 ```js
 var a;
+```
+### Output
+```js
 console.log("xxx")
 ```

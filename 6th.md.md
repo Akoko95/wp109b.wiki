@@ -16,9 +16,13 @@ console.log("n=", n, " a=", a);
 ```
 From:[Teacher's web source](http://programmermedia.org/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/%E6%9B%B8%E7%B1%8D/JavaScript/%E5%9F%BA%E7%A4%8E/function.md)
 
-"Variable" change requires "return"
-"Array" does not need "return"
-基本型態在founction裡面改了沒用，物件型態在founction裡面改了有用
+* "Variable" change requires "return".
+
+* "Array" does not need "return".
+
+The basic type is changed in the function, it is useless.
+
+The object type has been changed to be useful in the function.
 
 ## Point(fptr)
 ``` js
@@ -32,5 +36,3 @@ console.log("sub(8,5)="+sub(3, 5));
 console.log("f5(sub,8)="+f5(sub,8));
 ```
 From: [Teacher's Gitlab](https://gitlab.com/ccc109/wp/-/tree/master/03-js/05-fptr)
-
-因為f被指派為sub，a被指派為8，因此f5(sub,8)=3>>sub(8,5)

@@ -36,3 +36,22 @@
 13. Name.push(x) 
   (Add x to the content of n)
 ```
+### Time
+```js
+★ Need to use Date() function
+
+1. getHours() 
+
+2. getMinutes() 
+
+3. getSeconds() 
+
+4. getDay() 
+  (Get the week)
+
+5. getDate()
+
+6. getMonth() 
+  (0~11 months)
+
+```

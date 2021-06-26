@@ -9,7 +9,7 @@ NOTE | CONTENT
  VII | [JS](7th.md)
  VIII | [JS](8th.md)
  IX | [Gitlab in Vs code ](9th.md)
- X | [JS_Time](10th.md)
+ X | [Gitlab](10th.md)
  XI | [CSS](11th.md)
  XII | [Next Term](end.md)
 

@@ -4,26 +4,35 @@
 
 2. break 
 
-3. n.substr(x,y)
+3. Name.substr(x,y)
   (Take y from the x th word)
 
-4. n.substring(x,y) 
-(Take y from the x th word)
-5. n.length ==>字串長度
+4. Name.substring(x,y) 
+  (Take y from the x th word)
 
-6. n.toUpperCase() ==>將字串轉成大寫
+5. Name.length
 
-7. n.toLowerCase() ==>將字串轉成小寫
+6. Name.toUpperCase()
+  ( abc >> ABC )
 
-8. n.trim() ==>把前後的空白去掉
+7. Name.toLowerCase() 
+  ( ABC >> abc )
 
-9. n.concat(z) ==>將n跟z連接起來
+8. Name.trim()
+  (Remove the blanks before and after)
 
-10. n.charAt(x) ==>取出第x個字元
+9. Name.concat(z)
+  (Connect Name and z)
 
-11. n.charCodeAt(x) ==>取出第x個字元的unicode
+10. Name.charAt(x)
+  (Take out the xth character)
 
-12. n.slice(x) ==>切出第x個字後的內容
+11. Name.charCodeAt(x)
+  (Take out the xth character's UNICODE)
 
-13. n.push(x) ==>在n內容再加入一個x
+12. Name.slice(x)
+  (Cut out the content after the xth word)
+
+13. Name.push(x) 
+  (Add x to the content of n)
 ```

@@ -17,7 +17,7 @@ Computer Organization and Design RISC-V Edition -- 2nd Edition
 
 [oak](https://github.com/oakserver/oak)
 
-##進階技術
+## 進階技術
 
 [React.js](https://zh-hant.reactjs.org/tutorial/tutorial.html)
 

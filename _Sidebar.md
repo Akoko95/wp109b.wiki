@@ -5,3 +5,5 @@
 #### [IV. Java Script](4th.md)
 #### [V. JS](5th.md)
 #### [VI. JS](6th.md)
+#### [VII. JS](7th.md)
+#### [VIII. JS](8th.md)

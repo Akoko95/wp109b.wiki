@@ -8,7 +8,7 @@ NOTE | CONTENT
  VI | [JS](6th.md)
  VII | [JS](7th.md)
  VIII | [JS](8th.md)
- IX | [Github recourse in VC ](9.th)
+ IX | [Gitlab in Vs code ](9.th)
  X | []()
  XI | []()
  XII | []()

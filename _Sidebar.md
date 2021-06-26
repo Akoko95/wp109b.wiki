@@ -7,4 +7,4 @@
 #### [VI. JS](6th.md)
 #### [VII. JS](7th.md)
 #### [VIII. JS](8th.md)
-#### [IX. Github](9th.md)
+#### [IX. Gitlub](9th.md)
